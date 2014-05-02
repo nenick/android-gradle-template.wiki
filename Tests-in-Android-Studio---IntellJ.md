@@ -18,7 +18,8 @@ Process finished with exit code 1
     * Before launch -> Add -> Run External Tool -> Add
         * Program: ../gradlew
         * Parameters: processTestDebugResources testDebugClasses
-        * Working directory: $ModuleFileDir$
+        * Working directory (stable version): path-to-test-module
+        * Working directory (tricky version): $ModuleFileDir$ (= module of current focused file in editor tab)
 
 Finish, now your test should run. This must be repeated when classpath changes occur (e.g add new dependency).
 
