@@ -2,7 +2,7 @@
 
 **Main module must be the first entry in alphabetical order, or gradle buid will fail.**
 
-Wrong order is show by error message `The 'android' or 'android-library' plugin is required.`
+Wrong order is show by message `The 'android' or 'android-library' plugin is required.`
 
 ## AndroidSample occurrences
 
