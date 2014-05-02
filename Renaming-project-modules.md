@@ -6,7 +6,6 @@ Miss naming is show by error message: "The 'android' or 'android-library' plugin
 
 ## AndroidSample occurrences
 
-* root/build.gradle
 * root/settings.gradle
 * root/Scripts/*
 * root/*TestsRobolectric/build.gradle
@@ -15,5 +14,4 @@ Miss naming is show by error message: "The 'android' or 'android-library' plugin
 
 ## *TestRobolectric occurrences
 
-* root/build.gradle
 * root/settings.gradle
