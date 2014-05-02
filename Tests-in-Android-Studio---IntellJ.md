@@ -26,4 +26,15 @@ Finish, now your test should run. This must be repeated when classpath changes o
 ````
 !!! JUnit version 3.8 or later expected: java.lang.RuntimeException: Stub!
 ```
-When it occur, make the junit4 classpath entry as the first entry in that classpath.  
+When it occur, make the junit4 classpath entry as the first entry in that classpath.
+
+# Acceptance tests (Espresso)
+
+You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
+
+Open run configuration -> Defaults -> Android Test
+
+* Module: select main module
+* Specific instrumentation runner: com.google.android.apps.common.testing.testrunner.GoogleInstrumentationTestRunner
+
+Finish.
