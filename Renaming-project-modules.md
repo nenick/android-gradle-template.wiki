@@ -1,4 +1,4 @@
-# Avoid pitfalls at module renaming ...
+# Avoid pitfalls at module renaming
 
 **Main module must be the first entry in alphabetical order, or gradle buid will fail.**
 
