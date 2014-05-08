@@ -7,5 +7,6 @@ Wrong order is show by message `The 'android' or 'android-library' plugin is req
 For current interpreted build ordern start `./gradlw clean -i` and read the output line starting with "Included projects: [root project ..." expecting main module is first entry after project root folder.
 
 **When this error message occur then follow this:**
+
 1. Your main module is on first position in alphabetical order (MainModule, LibraryForMain, TestModule)
 2. Use upper **or** lower case letters for **all** modules.  (Upper letter are alphabetical before lower letters, you can proof it with a simple `ls` command)
