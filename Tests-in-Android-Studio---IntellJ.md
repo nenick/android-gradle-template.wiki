@@ -1,5 +1,36 @@
 # Setup Unit & Component tests (Robolectric)
 
+First step: start a test (I'm expecting you will see an error)
+
+## Fix the `Invalid byte 1 of 1-byte UTF-8 sequence.`
+* Edit your run configuration
+    * Working directory: $MODULE_DIR$
+
+## Force recompile of test classes
+1. Edit your run configuration
+    * Before launch -> Add -> Run External Tool -> Add
+        * Program: ../gradlew
+        * Parameters: processTestDebugResources testDebugClasses
+        * Working directory (stable version): path-to-test-module
+        * Working directory (tricky version): $ModuleFileDir$ (= module of focused file in editor)
+
+With tricky version you may set this configuration as default and just run each unit test like a plain java project. The tricky version force me often to reopen my project, because the run button will not be re enabled when you focus wrong module and an error occur. So i prefer current the stable version.
+
+With stable version you will need different setups for unit and component tests.
+
+# Acceptance tests (Espresso)
+
+You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
+
+Open run configuration -> Defaults -> Android Test
+
+* Module: select main module
+* Specific instrumentation runner: com.google.android.apps.common.testing.testrunner.GoogleInstrumentationTestRunner
+
+Finish.
+
+# (OBSOLETE) Setup Unit & Component tests (Robolectric)
+
 Unit and component test will need different classpath with an entry to compiled test classes.
 
 1. Start a test and you will get error like:
@@ -28,14 +59,3 @@ Finish, now your test should run. This must be repeated when classpath changes o
 !!! JUnit version 3.8 or later expected: java.lang.RuntimeException: Stub!
 ```
 When it occur, make the junit4 classpath entry as the first entry in that classpath.
-
-# Acceptance tests (Espresso)
-
-You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
-
-Open run configuration -> Defaults -> Android Test
-
-* Module: select main module
-* Specific instrumentation runner: com.google.android.apps.common.testing.testrunner.GoogleInstrumentationTestRunner
-
-Finish.
