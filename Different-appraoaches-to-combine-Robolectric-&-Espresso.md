@@ -2,9 +2,9 @@
 
 I tried different approaches to combine android studio with robolectric & espresso. But at the end i ended with my promoted setup, because of to many drawbacks with the others.
 
-## Here some explanation for the different approaches:
+** Here some explanation for the different approaches:**
 
-### application module + espresso + robolectric
+## application module + espresso + robolectric
 
 There is an example https://github.com/robolectric/deckard-gradle supported by robolectric maintainers. This is based on the plugin https://github.com/robolectric/gradle-android-test-plugin. But this have a drawback with dependency pollution reported at https://github.com/robolectric/gradle-android-test-plugin/issues/17 which results in slow esspresso tests compile time and execution time.
 
@@ -44,7 +44,7 @@ dependencies {
 }
 ```
 
-### seperate espresso
+## seperate espresso
 
 An example is shown by https://github.com/stephanenicolas/Quality-Tools-for-Android but it is much outdated and had also some drawbacks. It will recompile and makes android studio behave strange. It flags application module sources as (root source) of the espresso test module. That works but not intuitive.
 
@@ -71,7 +71,7 @@ android {
 }
 ```
 
-### spereate robolectric
+## spereate robolectric
 
 There exist a plugin https://github.com/novoda/gradle-android-test-plugin which enable us to put robolectric tests in a sperate package. This project setup works for me great:
 
