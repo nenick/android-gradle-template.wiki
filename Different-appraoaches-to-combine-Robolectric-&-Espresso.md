@@ -2,7 +2,7 @@
 
 I tried different approaches to combine android studio with robolectric & espresso. But at the end i ended with my promoted setup, because of to many drawbacks with the others.
 
-** Here some explanation for the different approaches:**
+**Here some explanation for the different approaches:**
 
 ## application module + espresso + robolectric
 
