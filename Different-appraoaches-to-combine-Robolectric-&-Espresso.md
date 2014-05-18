@@ -71,6 +71,8 @@ android {
 }
 ```
 
+See also this thread https://github.com/nenick/android-gradle-template/issues/2
+
 ## spereate robolectric
 
 There exist a plugin https://github.com/novoda/gradle-android-test-plugin which enable us to put robolectric tests in a sperate package. This project setup works for me great:
