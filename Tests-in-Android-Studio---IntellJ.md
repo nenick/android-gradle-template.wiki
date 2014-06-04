@@ -27,7 +27,7 @@ Would be great to start tests with just a right click? Then setup a default conf
   * add `Run External Tool`
     * Program: `./gradlew`
     * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
-    * Working directory (stable version): `path-to-whole-project-root`
+    * Working directory: `path-to-whole-project-root`
 
 # Acceptance tests (Espresso)
 
