@@ -13,12 +13,10 @@ First step: start a test (I'm expecting you will see an error)
     * Before launch -> Add -> Run External Tool -> Add
         * Program: `../gradlew`
         * Parameters: `testDebugClasses`
-        * Working directory (stable version): `path-to-test-module`
-        * Working directory (tricky version): `$ModuleFileDir$` (= module of focused file in editor)
+        * Working directory: `path-to-test-module`
+    
 
-With tricky version you may set this configuration as default and just run each unit test like a plain java project. The tricky version force me often to reopen my project, because the run button will not be re enabled when you focus wrong module and an error occur. So i prefer current the stable version.
-
-With stable version you will need different setups for unit and component tests.
+But you will need different setups for unit and component tests. I prefer the more generic version with the cost, that I try to tecomple all test modules. Trade further for that ...
 
 ## How to do it once for all
 
