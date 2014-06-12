@@ -4,7 +4,11 @@ I tried different approaches to combine android studio with robolectric & espres
 
 **Here some explanation for the different approaches:**
 
-## application module + espresso + robolectric
+## application module + espresso + robolectric (JCAndKSolutions)
+
+Not tried this solution yet https://github.com/JCAndKSolutions/android-unit-test
+
+## application module + espresso + robolectric (robolectric)
 
 There is an example https://github.com/robolectric/deckard-gradle supported by robolectric maintainers. This is based on the plugin https://github.com/robolectric/gradle-android-test-plugin. But this have a drawback with dependency pollution reported at https://github.com/robolectric/gradle-android-test-plugin/issues/17 which results in slow esspresso tests compile time and execution time.
 
