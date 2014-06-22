@@ -16,7 +16,7 @@ First step: start a test (I'm expecting you will see an error)
         * Working directory: `path-to-test-module`
     
 
-But you will need different setups for unit and component tests. I prefer the more generic version with the cost, that I try to tecomple all test modules. Read further for that ...
+But you will need different setups for unit and component tests. I prefer the more generic version with the cost to compile all test modules. Read further for that ...
 
 ## How to do it once for all
 
