@@ -4,6 +4,8 @@
 
 First step: start a test (I'm expecting you will see an error)
 
+_When the test class could not be found, try starting the test a second time. This effect comes through a workaround for missing robolectric support in android studio where the iml file is modified by a gradle task._
+
 ### Fix the `Invalid byte 1 of 1-byte UTF-8 sequence.`
 * Edit your run configuration
     * Working directory: `$MODULE_DIR$`
