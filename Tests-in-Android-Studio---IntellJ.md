@@ -6,10 +6,10 @@ Would be great to start tests with just a right click? Then setup a default Unit
 
 * Select default Unit Test run configuration
   * Working directory: `$MODULE_DIR$`
-  * add `Run External Tool`
+  * At `before launch: Make`, add `Run External Tool`
     * Program: `./gradlew`
     * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
-    * Working directory: `path-to-whole-project-root`
+    * Working directory: `path-to-whole-project-root` (e.g. ../workspace/android-gradle-template)
 
 ## How to do it for each single test module
 
