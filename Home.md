@@ -15,3 +15,31 @@ Welcome to the android-gradle-template wiki!
 * (plan) fragment activity example with unit, component and acceptance tests
 * (plan) example what i mean with the experimental acceptance test with robolectric
 * (plan) ...
+
+## Test variants
+
+**unit test**
+Test with mocks for all class dependencies.
+For testing direct database operations i don't like to mock the real database. Database is fast
+enough for unit tests and writing cursor mocks need much effort. Database tests are done here too.
+
+**component test**
+Put app components under test. It's your decision, what you call a component. Good approaches maybe
+Activities, Fragments, (any other ideas?), ...
+
+***experimental***
+For apps designed with single activity to handle all fragments. Try writing tests as component test
+like you will write they in espresso. This should work and is very fast, but not suggested by google
+coding guides and not from the robolectric programmer.
+
+**acceptance tests**
+Instrument your app with espresso to show that your app may handle the basic work flows correctly
+on one or all your device variants.
+
+## See also my inspiration sources
+
+[Quality-Tools-for-Android](https://github.com/stephanenicolas/Quality-Tools-for-Android)
+
+[deckard-gradle](https://github.com/robolectric/deckard-gradle)
+
+[android-tdd-playground](https://github.com/pestrada/android-tdd-playground)
