@@ -1,5 +1,16 @@
 # Setup Unit & Component tests (Robolectric)
 
+## How to do it once for all
+
+Would be great to start tests with just a right click? Then setup a default configuration for all tests. Current the only drawback is, that it **try** at each test start to recompile component & unit tests. 
+
+* Select default Unit Test run configuration
+  * Working directory: `$MODULE_DIR$`
+  * add `Run External Tool`
+    * Program: `./gradlew`
+    * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
+    * Working directory: `path-to-whole-project-root`
+
 ## How to do it for each single test module
 
 First step: start a test (I'm expecting you will see an error)
@@ -18,18 +29,7 @@ _When the test class could not be found, try starting the test a second time. Th
         * Working directory: `path-to-test-module`
     
 
-But you will need different setups for unit and component tests. I prefer the more generic version with the cost to compile all test modules. Read further for that ...
-
-## How to do it once for all
-
-Would be great to start tests with just a right click? Then setup a default configuration for all tests. Current the only drawback is, that it **try** at each test start to recompile component & unit tests. 
-
-* Select default Unit Test run configuration
-  * Working directory: `$MODULE_DIR$`
-  * add `Run External Tool`
-    * Program: `./gradlew`
-    * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
-    * Working directory: `path-to-whole-project-root`
+But you will need different setups for unit and component tests. I prefer the more generic version with the cost to compile all test modules.
 
 # Acceptance tests (Espresso)
 
