@@ -2,7 +2,7 @@
 
 ## How to do it once for all
 
-Would be great to start tests with just a right click? Then setup a default configuration for all tests. Current the only drawback is, that it **try** at each test start to recompile component & unit tests. 
+Would be great to start tests with just a right click? Then setup a default UnitTest configuration for all tests. Current the only drawback is that it **try** to compile all component & unit tests.
 
 * Select default Unit Test run configuration
   * Working directory: `$MODULE_DIR$`
