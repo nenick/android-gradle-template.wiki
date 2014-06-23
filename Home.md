@@ -16,6 +16,27 @@ Welcome to the android-gradle-template wiki!
 * (plan) example what i mean with the experimental acceptance test with robolectric
 * (plan) ...
 
+## Features wish (or just ideas)
+
+* ui test coverage (is done when novoda test plguin is updated)
+* ui test screen shots with spoon, include dialogs
+* collect all test reports nicely
+* all nice tools from Quality-Tools-for-Android (pmd, checkstyle, ..)
+* improve adapter handling with https://github.com/excilys/androidannotations/wiki/Adapters-and-lists
+* rest communication genrated with AndroidAnnotations
+* json mapping object generated with [jsonschema2pojo](https://github.com/joelittlejohn/jsonschema2pojo)
+* test server communication with wire mock (for component test and ui tests)
+* generate database content at same time like android annotations
+* in application communication events with [Otto](http://square.github.io/otto/)
+* package-by-feature instead of package-by-layer
+* Sonar for code statistics
+* follow more best practices (use string.xml, ...)
+* RoboCoP + SQLiteCipher
+* MVVM pattern with [android-binding](https://code.google.com/p/android-binding/)
+* There are many more interesting libraries out http://www.appbrain.com/stats/libraries/dev
+* rest error handling
+* try robolectric + espresso solution at https://github.com/JCAndKSolutions/android-unit-test
+
 ## Test variants
 
 **unit test**
@@ -43,3 +64,26 @@ on one or all your device variants.
 [deckard-gradle](https://github.com/robolectric/deckard-gradle)
 
 [android-tdd-playground](https://github.com/pestrada/android-tdd-playground)
+
+## Project structure (need rewrite to have a feature oriented structure)
+
+AndroidSample
+
+* src/main/java/com/example/
+    * **activities** activity classes
+    * **adapters** data adapters with cursor loader
+    * **fragments** fragment classes
+    * **json** model classes for rest communication
+    * **managers** wraps content provider usage
+    * **rest** rest communication clients
+    * **receivers**
+    * **services**
+    * **viewmodel** model classes for your views
+* src/gen/com/example/
+    * **database** (generated) database tables and helpers
+    * **provider** (generated) provider for your database content
+    * **model** (generated) helper classes to access cursor content
+* src/test/java/
+    * **com/example** tests with espresso
+* build/source/apt/<buildvariant>/
+    * **com/example** (generated) classes with AndroidAnnotations
