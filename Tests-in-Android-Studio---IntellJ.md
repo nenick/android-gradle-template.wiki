@@ -1,8 +1,6 @@
 # Setup Unit & Component tests (Robolectric)
 
-## How to do it once for all
-
-Would be great to start tests with just a right click? Then setup a default UnitTest configuration for all tests. Current the only drawback is that it **try** to compile all component & unit tests.
+Would be great to start tests with just a right click? Then setup a default UnitTest configuration. Current the only drawback is that it **try** to compile all component & unit tests.
 
 * Select default Unit Test run configuration
   * Working directory: `$MODULE_DIR$`
@@ -11,7 +9,18 @@ Would be great to start tests with just a right click? Then setup a default Unit
     * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
     * Working directory: `path-to-whole-project-root` (e.g. ../workspace/android-gradle-template)
 
-## How to do it for each single test module
+# Acceptance tests (Espresso)
+
+You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
+
+Open run configuration -> Defaults -> Android Test
+
+* Module: select main module
+* Specific instrumentation runner: com.google.android.apps.common.testing.testrunner.GoogleInstrumentationTestRunner
+
+Finish.
+
+# (Obsolete) Robolectric: How to do it for each single test
 
 First step: start a test (I'm expecting you will see an error)
 
@@ -30,17 +39,6 @@ _When the test class could not be found, try starting the test a second time. Th
     
 
 But you will need different setups for unit and component tests. I prefer the more generic version with the cost to compile all test modules.
-
-# Acceptance tests (Espresso)
-
-You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
-
-Open run configuration -> Defaults -> Android Test
-
-* Module: select main module
-* Specific instrumentation runner: com.google.android.apps.common.testing.testrunner.GoogleInstrumentationTestRunner
-
-Finish.
 
 # (OBSOLETE) Setup Unit & Component tests (Robolectric)
 
