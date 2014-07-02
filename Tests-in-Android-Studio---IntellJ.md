@@ -9,6 +9,9 @@ Would be great to start tests with just a right click? Then setup a default Unit
     * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
     * Working directory: `path-to-whole-project-root` (e.g. ../workspace/android-gradle-template)
 
+`Class not found: "com.example.activities.DatabaseActivityTest"``
+When this message occur start your test again, current workaround force this behaviour to get robolectric tests running inside Android Studio.
+
 # Acceptance tests (Espresso)
 
 You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
