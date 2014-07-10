@@ -6,8 +6,8 @@ Would be great to start tests with just a right click? Then setup a default Unit
   * Working directory: `$MODULE_DIR$`
   * At `before launch: Make`, add `Run External Tool`
     * Program: `./gradlew`
-    * Parameters: `:UnitTestsRobolectric:testDebugClasses :ComponentTestsRobolectric:testDebugClasses`
-    * Working directory: `path-to-whole-project-root` (e.g. ../workspace/android-gradle-template)
+    * Parameters: `testDebugClasses`
+    * Working directory: `$ProjectFileDir$`
 
 `Class not found: "com.example.activities.DatabaseActivityTest"``
 When this message occur start your test again, current workaround force this behaviour to get robolectric tests running inside Android Studio.
