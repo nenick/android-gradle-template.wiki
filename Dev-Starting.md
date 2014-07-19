@@ -38,7 +38,7 @@ _(template configuration by deletion)_
 
 `AndroidManifest.xml` change the name at `android:label="TemplateApp"`
 
-## For more tips see other dev marked wiki articles
+## More tips at other dev marked articles
 
 next steps could be:
 
