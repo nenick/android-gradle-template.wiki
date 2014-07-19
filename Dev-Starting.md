@@ -34,6 +34,8 @@ _(template configuration by deletion)_
 * reimport gradle
 * remove the `GenerateJsonRestModel` module
 
+After you removed a part there a many more obsolete artefacts, but you will find them easy.
+
 ## Rename your app
 
 `AndroidManifest.xml` change the name at `android:label="TemplateApp"`
