@@ -10,3 +10,9 @@ For current interpreted build ordern start `./gradlw clean -i` and read the outp
 
 1. Your main module is on first position in alphabetical order (MainModule, LibraryForMain, TestModule)
 2. Use upper **or** lower case letters for **all** modules.  (Upper letter are alphabetical before lower letters, you can proof it with a simple `ls` command)
+
+# Some other position which could be forget
+
+`Scripts/*.sh` Modify start scripts
+`Scripts/jacoco-support.gradle` app source collection
+`AppUnitTests/src/test/resources/org.robolectric.Config.properties` Point to AndroidManifest.xml `AppComponentTests/src/test/resources/org.robolectric.Config.properties` Point to AndroidManifest.xml
