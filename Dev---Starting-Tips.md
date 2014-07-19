@@ -1,0 +1,20 @@
+# Idea how to start development based on this template.
+_for how to get started read the readme.md_
+
+**Clone project**
+
+`git clone https://github.com/nenick/android-gradle-template.git your-app-name`
+
+**replace git history with clean one**
+
+```
+cd your-app-name
+rm -rf .git
+git init
+```
+
+**Decide what you need** _(template configuration by deletion)_
+
+you don't plan to include database `rm -rf GenerateDatabaseClasses`
+
+you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock App/src/gen`
