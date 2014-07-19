@@ -20,4 +20,6 @@ you don't plan to include database `rm -rf GenerateDatabaseClasses`
 
 you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock App/src/gen`
 
+and remove them also from the settings.gradle file.
+
 **For more tips see other dev marked wiki articles**
