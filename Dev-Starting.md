@@ -18,9 +18,9 @@ git init
 
 you don't plan to include database `rm -rf GenerateDatabaseClasses`
 
-you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock App/src/gen`
+you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock`
 
-and remove them also from the settings.gradle file.
+Also remove them from the `settings.gradle` and `App/build.gradle` file.
 
 **Rename your app**
 
