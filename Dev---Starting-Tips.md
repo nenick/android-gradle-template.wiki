@@ -19,3 +19,5 @@ git init
 you don't plan to include database `rm -rf GenerateDatabaseClasses`
 
 you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock App/src/gen`
+
+**For more tips see other dev marked wiki articles**
