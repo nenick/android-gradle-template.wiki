@@ -27,3 +27,7 @@ and remove them also from the settings.gradle file.
 `AndroidManifest.xml` change the name at `android:label="TemplateApp"`
 
 **For more tips see other dev marked wiki articles**
+
+good approach
+
+1. design your database https://github.com/nenick/android-gradle-template/wiki/Dev-Database
