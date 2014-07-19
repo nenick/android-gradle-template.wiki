@@ -22,4 +22,8 @@ you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock App/src
 
 and remove them also from the settings.gradle file.
 
+**Rename your app**
+
+`AndroidManifest.xml` change the name at `android:label="TemplateApp"`
+
 **For more tips see other dev marked wiki articles**
