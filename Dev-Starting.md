@@ -2,11 +2,11 @@
 
 _for how to get started read the readme.md_
 
-**Clone project**
+## Clone project
 
 `git clone https://github.com/nenick/android-gradle-template.git your-app-name`
 
-**replace git history with clean one**
+## replace git history with clean one
 
 ```
 cd your-app-name
@@ -14,20 +14,30 @@ rm -rf .git
 git init
 ```
 
-**Decide what you need** _(template configuration by deletion)_
+## Import now in Android Studio
 
-you don't plan to include database `rm -rf GenerateDatabaseClasses`
+## Decide what you need _(template configuration by deletion)_
 
-you don't plan to include network `rm -rf GenerateJsonRestModel Wiremock`
+### no database 
 
-Also remove them from the `settings.gradle` and `App/build.gradle` file.
+* remove from `settings.gradle` the `GenerateDatabaseClasses` module
+* remove from `App/build.gradle` the `GenerateDatabaseClasses` dependency 
+* reimport gradle
+* remove the `GenerateDatabaseClasses` module
 
-**Rename your app**
+### no network 
+
+* remove from `settings.gradle` the `GenerateJsonRestModel` module
+* remove from `App/build.gradle` the `GenerateJsonRestModel` dependency 
+* reimport gradle
+* remove the `GenerateJsonRestModel` module
+
+## Rename your app
 
 `AndroidManifest.xml` change the name at `android:label="TemplateApp"`
 
-**For more tips see other dev marked wiki articles**
+## For more tips see other dev marked wiki articles
 
-good approach
+next steps could be:
 
 1. design your database https://github.com/nenick/android-gradle-template/wiki/Dev-Database
