@@ -16,7 +16,9 @@ git init
 
 ## Import now in Android Studio
 
-## Decide what you need _(template configuration by deletion)_
+## Decide what you need 
+
+_(template configuration by deletion)_
 
 ### no database 
 
