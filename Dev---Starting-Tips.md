@@ -1,4 +1,5 @@
-# Idea how to start development based on this template.
+# Start template based dev
+
 _for how to get started read the readme.md_
 
 **Clone project**
