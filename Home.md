@@ -23,6 +23,7 @@ Travis has no build tools 20.0.0 yet, current i use a workaround referenced here
 
 * ui test coverage (is done when novoda test plguin is updated)
 * ui test screen shots with spoon, include dialogs
+* in app event based communication https://github.com/greenrobot/EventBus
 * collect all test reports nicely
 * all nice tools from Quality-Tools-for-Android (pmd, checkstyle, ..)
 * improve adapter handling with https://github.com/excilys/androidannotations/wiki/Adapters-and-lists
