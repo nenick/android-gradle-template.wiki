@@ -12,6 +12,8 @@ Would be great to start tests with just a right click? Then setup a default Unit
 `Class not found: "com.example.activities.DatabaseActivityTest"``
 When this message occur start your test again, current workaround force this behaviour to get robolectric tests running inside Android Studio.
 
+Sometimes i have the issue $ProjectFileDir$ is not set. I must close and reopen the Project, then all is fine. You can avoid it if you write hard path for it.
+
 # Acceptance tests (Espresso)
 
 You must use the custom test runner from espresso. Here I prefer to set up default run configuration.
