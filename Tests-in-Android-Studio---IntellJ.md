@@ -8,6 +8,7 @@ Would be great to start tests with just a right click? Then setup a default Unit
     * Program: `./gradlew`
     * Parameters: `testDebugClasses`
     * Working directory: `$ProjectFileDir$`
+  * remove the already existing make step (not more necessary)
 
 `Class not found: "com.example.activities.DatabaseActivityTest"``
 When this message occur start your test again, current workaround force this behaviour to get robolectric tests running inside Android Studio.
