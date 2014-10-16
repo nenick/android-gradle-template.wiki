@@ -1,8 +1,5 @@
 Welcome to the android-gradle-template wiki!
 
-Travis has no build tools 20.0.0 yet, current i use a workaround referenced here https://github.com/travis-ci/travis-ci/issues/2470
-
-
 ## Milestones
 
 1. (done) working setup android studio + gradle + espresso + robolectric
