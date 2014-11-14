@@ -37,7 +37,7 @@ Welcome to the android-gradle-template wiki!
 * There are many more interesting libraries out http://www.appbrain.com/stats/libraries/dev
 * rest error handling
 * try robolectric + espresso solution at https://github.com/JCAndKSolutions/android-unit-test 
-*code coverage with Cobertura (it has a line-execution counting feature which JaCoCo lacks and it desirable)
+* code coverage with Cobertura (it has a line-execution counting feature which JaCoCo lacks and it desirable)
 
 ## Test variants
 
