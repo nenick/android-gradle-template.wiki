@@ -36,7 +36,8 @@ Welcome to the android-gradle-template wiki!
 * MVVM pattern with [android-binding](https://code.google.com/p/android-binding/)
 * There are many more interesting libraries out http://www.appbrain.com/stats/libraries/dev
 * rest error handling
-* try robolectric + espresso solution at https://github.com/JCAndKSolutions/android-unit-test
+* try robolectric + espresso solution at https://github.com/JCAndKSolutions/android-unit-test 
+*code coverage with Cobertura (it has a line-execution counting feature which JaCoCo lacks and it desirable)
 
 ## Test variants
 
