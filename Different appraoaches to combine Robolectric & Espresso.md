@@ -6,7 +6,7 @@ I tried different approaches to combine android studio with robolectric & espres
 
 ## application module + espresso + robolectric (JCAndKSolutions)
 
-Not tried this solution yet https://github.com/JCAndKSolutions/android-unit-test
+A great working solution https://github.com/JCAndKSolutions/android-unit-test
 
 ## application module + espresso + robolectric (robolectric)
 
