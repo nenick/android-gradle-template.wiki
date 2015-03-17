@@ -1,3 +1,7 @@
+# OBSOLETE
+
+This template project works on command-line and with Android Studio without any extra magic configuration.
+
 # Setup Unit & Component tests (Robolectric)
 
 Would be great to start tests with just a right click? Then setup a default UnitTest configuration. Current the only drawback is that it **try** to compile all component & unit tests.
