@@ -1,3 +1,7 @@
+# Obsolete
+
+Most of the issues are gone and no more plugin is necessary.
+
 # There exist other ways to accomplish this setup
 
 I tried different approaches to combine android studio with robolectric & espresso. But at the end i ended with my promoted setup, because of to many drawbacks with the others.
