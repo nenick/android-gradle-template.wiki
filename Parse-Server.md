@@ -28,7 +28,7 @@ prepare for install parse
 
 http://www.liquidweb.com/kb/how-to-install-mongodb-on-centos-7/
 
-* edit /etc/yum.repos.d/mongodb.repo
+edit /etc/yum.repos.d/mongodb.repo
 
     [mongodb]
     name=MongoDB Repository
@@ -47,7 +47,8 @@ http://www.liquidweb.com/kb/how-to-install-mongodb-on-centos-7/
 
 * npm install -g parse-dashboard
 * create parse-dashboard-config.json
-* change ip to yours 
+
+> change ip to yours 
 
     {
       "apps": [
