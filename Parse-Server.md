@@ -30,11 +30,11 @@ http://www.liquidweb.com/kb/how-to-install-mongodb-on-centos-7/
 
 * edit /etc/yum.repos.d/mongodb.repo
 
-[mongodb]
-name=MongoDB Repository
-baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
-gpgcheck=0
-enabled=1
+    [mongodb]
+    name=MongoDB Repository
+    baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
+    gpgcheck=0
+    enabled=1
 
 * yum -y update 
 * yum -y install mongodb-org mongodb-org-server
@@ -49,23 +49,23 @@ enabled=1
 * create parse-dashboard-config.json
 * change ip to yours 
 
-{
-  "apps": [
     {
-      "serverURL": "http://192.168.102.88:1337/parse",
-      "appId": "myAppId",
-      "masterKey": "myMasterKey",
-      "appName": "My Parse Server App",
-      "iconName": "MyAppIcon.png"
+      "apps": [
+        {
+          "serverURL": "http://192.168.102.88:1337/parse",
+          "appId": "myAppId",
+          "masterKey": "myMasterKey",
+          "appName": "My Parse Server App",
+          "iconName": "MyAppIcon.png"
+        }
+      ],
+      "users": [
+        {
+          "user":"user",
+          "pass":"pass"
+        }
+      ]
     }
-  ],
-  "users": [
-    {
-      "user":"user",
-      "pass":"pass"
-    }
-  ]
-}
 
 ## Start MongoDB and Parse Tools
 
